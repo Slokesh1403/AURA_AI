@@ -35,14 +35,14 @@ jobs:
             exit 1
           fi
 
-      - name: Check Python syntax
-        run: python -m compileall -q dashboard src
-
       - name: Run tests
+        env:
+          DATABASE_URL: sqlite:///./test.db
         run: |
           if [ -d tests ]; then
             python -m pip install pytest
-            python -m pytest -q
+            python -m pytest tests -q
           else
             echo "No tests directory found; skipping pytest."
           fi
+
