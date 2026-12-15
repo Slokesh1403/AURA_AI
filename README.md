@@ -169,8 +169,8 @@ aura-ai-python/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd aura-ai-python
+git clone https://github.com/Slokesh1403/AURA_AI.git
+cd AURA_AI
 ```
 
 ### 2. Create a virtual environment
