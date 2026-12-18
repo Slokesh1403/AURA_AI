@@ -30,6 +30,7 @@ from src.rag.document_details import get_document_chunks
 from src.document_processing.file_qa_service import (
     answer_from_uploaded_file
 )
+from src.database.connection import initialize_database
 from src.database.conversation_service import (
     create_conversation,
     save_message,
@@ -52,6 +53,8 @@ st.set_page_config(
     layout="wide"
 )
 apply_theme()
+# Initialize PostgreSQL database tables
+initialize_database()
 
 
 render_page_header(

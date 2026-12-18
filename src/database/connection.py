@@ -54,3 +54,11 @@ def get_database_session():
 
     finally:
         db.close()
+def initialize_database():
+    """
+    Create all database tables if they do not exist.
+    """
+
+    from src.database.models import Conversation, ChatMessage
+
+    Base.metadata.create_all(bind=engine)
